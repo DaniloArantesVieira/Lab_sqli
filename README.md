@@ -49,9 +49,3 @@ python app_secure.py
 ## Aviso importante
 
 Este laboratório deve ser utilizado **somente em ambiente controlado** para fins acadêmicos. Não execute exemplos vulneráveis em produção.
-
-## Melhorias futuras
-
-- Renomear a pasta para `sqli_lab` ou `lab_sqli`.
-- Incluir um banco de dados de teste.
-- Adicionar exemplos de payloads e comparação de resultados.
