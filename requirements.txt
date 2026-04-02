@@ -1,0 +1,4 @@
+# Dependências comuns para um laboratório web com Python.
+# Ajuste conforme os imports reais do projeto.
+
+Flask
