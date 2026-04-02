@@ -5,9 +5,12 @@ Laboratório didático para demonstrar a diferença entre uma implementação **
 ## Estrutura
 
 ```text
-lab__sqli/
-├─ app_secure.py
-└─ app_sql_injection.py
+sqli_lab/
+├─ src/
+│  ├─ app_secure.py
+│  └─ app_sql_injection.py
+├─ README.md
+└─ requirements.txt
 ```
 
 ## Objetivo
